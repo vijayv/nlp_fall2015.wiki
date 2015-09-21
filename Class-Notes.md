@@ -21,3 +21,22 @@ Certain sounds evoke certain meanings in peoples minds
 
 #### Is stemming useful?
 For word counts and parts of speech tagging, it can be useful
+
+## Tagging
+Decent improvement in going from unigrams to bigrams
+Only small improvements in going from bigrams to trigrams
+
+Performance depends on amount of training data, tagset, differences between traing and test, and number of unknown words
+
+### Evaluation Metrics
+#### Binary Condition 
+(correct, incorrect)
+
+#### Set-based metrics
+(precision, recall)
+F-measure: a way to balance between precision and recall
+
+
+### Debugging
+#### Confusion Matrix
+common errors
