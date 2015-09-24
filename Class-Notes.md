@@ -1,11 +1,9 @@
-# Class Notes
-***
-#### Applications of NLP
+# Applications of NLP
 * Essay scoring in standardized testing
 * Spelling suggestions
 * Applications in Social Sciences
 
-#### Morphology
+## Morphology
 Morphemes: smallest grammatical unit in a language. May or may not stand alone. (The smallest meaningful part of a word)
 
 _Derivational_ Morphemes: Change the meaning or part of speech (building/noun vs build/verb)
@@ -19,10 +17,15 @@ Regex for Stemming
 [Jabberwocky](https://en.wikipedia.org/wiki/Jabberwocky)
 Certain sounds evoke certain meanings in peoples minds
 
-#### Is stemming useful?
+### Is stemming useful?
 For word counts and parts of speech tagging, it can be useful
 
-## Tagging
+# Parts of Speech Tagging
+## 3 Kinds
+n-gram
+transformational
+rule-based
+
 Decent improvement in going from unigrams to bigrams
 Only small improvements in going from bigrams to trigrams
 
@@ -40,3 +43,18 @@ F-measure: a way to balance between precision and recall
 ### Debugging
 #### Confusion Matrix
 common errors
+
+# Language Models
+Goal: compute the probability of a sentence or a sequence of words
+`P(W) = P(w1, w2, w3...wn)`
+
+We use the chain rule from probability theory.
+
+## N-gram approximations
+_The Markov Assumption_: probability of future event depends only on a limited history of preceding events.  
+Bigram model: only look at preceding word
+Trigram model: only look at the two preceding word  
+
+Simplest Case: Unigram Model. Consider each word on its own.
+
+Maximum Likelihood Estimate: How often did the word occur with the previous word divided by how often did the previous word occur. In other words, how many times did the previous word occur, and what percent of the time did this word follow that word?
