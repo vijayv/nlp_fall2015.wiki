@@ -58,3 +58,39 @@ Trigram model: only look at the two preceding word
 Simplest Case: Unigram Model. Consider each word on its own.
 
 Maximum Likelihood Estimate: How often did the word occur with the previous word divided by how often did the previous word occur. In other words, how many times did the previous word occur, and what percent of the time did this word follow that word?
+
+# 6. Chunking
+
+## Chunking in NLTK
+- CONLL: Chunked Corpus
+- SemCor (Semantic Corpus)
+- Regex
+    - A sequence of part-of-speech tags delimited using angle brackets ("\<DT\>\<JJ\>\<NN\>")
+    - "\<NN\>+" matches one or more reps of the tag NN
+    - "\<NN|JJ\>" matches the NN or JJ
+    - Order of the rules matter
+
+## Evaluating Chunking
+### Metrics
+- Precision: the fraction of the new chunks that are correct
+- Recall: the fraction of the original chunks returned
+- F-Score (F-measure): a combination of precision and recall (usually the "harmonic mean")
+F = (2*precision*recall)/(precision+recall)
+
+## Chunking vs Parsing
+Chunking is a popular alternative to full parsing
+- more efficient
+- more robust
+- often deterministic (only one solution)
+- often sufficient
+
+## IOB tags
+
+## Collocation
+### How to identify?
+
+
+### Why think about them?
+- Natural language generation
+- Parsing / Chunking
+- Better word counts and disambiguation
