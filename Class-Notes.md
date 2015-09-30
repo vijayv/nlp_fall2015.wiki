@@ -1,4 +1,4 @@
-# Applications of NLP
+## Applications of NLP
 * Essay scoring in standardized testing
 * Spelling suggestions
 * Applications in Social Sciences
@@ -89,8 +89,27 @@ Chunking is a popular alternative to full parsing
 ## Collocation
 ### How to identify?
 
-
 ### Why think about them?
 - Natural language generation
 - Parsing / Chunking
 - Better word counts and disambiguation
+
+## Term Weighting
+### TF-IDF
+Term Frequency - Inverse Term Frequency  
+w = (1 + log tf) x log(N / df)  
+
+### PMI: Pointwise Mutual Information
+From Manning & Schuetze: roughly a measure of how much one word tells us about another.  
+Easy to compute  
+
+Problems with PMI for Collocations: Low Counts  
+- biased towards infrequent events
+    - Laplace smoothing
+- In NLTK, we can exclude infrequent words
+
+## Information Extraction
+extracting structured data from unstructured text  
+Information Extraction = segmentation + classification + association
+
+
