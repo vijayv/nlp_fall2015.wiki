@@ -112,4 +112,34 @@ Problems with PMI for Collocations: Low Counts
 extracting structured data from unstructured text  
 Information Extraction = segmentation + classification + association
 
+## Wordnet
+
+### Homonymy
+_Homographs_ same spelling, different meaning
+_Homophones_ same sound, different meaning
+_Homonyms_ same spelling, same meaning
+
+### Polysemy
+A _polysemous_ word has related meanings  
+Most non-rare words have multiple meanings  
+Example:
+- The bank was constructed in 1875. (refers to a physical building)
+- I withdrew the money from the bank. (refers to the institution)
+
+### Synonym
+Words that have the same meaning but are spelled differently  
+But, not two words are really a perfect substitute for each other
+
+[Graphwords](http://graphwords.com)
+
+### Antonyms
+Words that have opposite meaning and are spelled differently
+
+### Hyponymy and Hypernymy
+Hyper is above, more abstraction
+Hypo is below, more detailed
+
+### Synonymy
+Difference between similarity and relatedness
+
 
