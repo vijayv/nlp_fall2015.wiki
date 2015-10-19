@@ -142,4 +142,13 @@ Hypo is below, more detailed
 ### Synonymy
 Difference between similarity and relatedness
 
+# Machine Learning in Text Classification
+bag of words: compare the count of word occurrences between documents  
+
+## Naive Bayes
+[Explanation: See Answer 2](http://stackoverflow.com/questions/10059594/a-simple-explanation-of-naive-bayes-classification)  
+### Bayes' Rule
+translates causal knowledge into diagnostic knowledge
+
+
 
